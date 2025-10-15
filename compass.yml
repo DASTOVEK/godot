@@ -1,0 +1,14 @@
+name: godot
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/b17e1efb-d1e0-463f-a79d-a2fbc6a86426
+description: Godot Engine – Multi-platform 2D and 3D game engine
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - language:c++
+  - source:github
+customFields: null
